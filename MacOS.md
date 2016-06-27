@@ -26,7 +26,8 @@ d. check for updates whenever you want
 updater->checkForUpdates();
 ```
 ##3. Prepare file updater. 
-File updater is a tool that will replace old version binary with new downloaded version
+File updater is a tool that will replace old version binary with new downloaded version.
+
 Build updater.xcodeproj natively using your version of sdk and gcc
 ```bash
 $ xcodebuild \
