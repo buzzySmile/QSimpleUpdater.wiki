@@ -17,9 +17,9 @@ updater->setApplicationVersion(QCoreApplication::applicationVersion());
 ```
 c. Tell the updater where it should download the changelog, current version and download link data
 ```c++
-updater->setChangelogUrl("https://raw.githubusercontent.com/pixraider/QSimpleUpdater/master/example/remote_hosting/CHANGELOG");
+updater->setChangelogUrl("https://raw.githubusercontent.com/buzzySmile/QSimpleUpdater/master/example/remote_hosting/CHANGELOG");
 
-updater->setReferenceUrl("https://raw.githubusercontent.com/pixraider/QSimpleUpdater/master/example/remote_hosting/CURRENT_VERSION");
+updater->setReferenceUrl("https://raw.githubusercontent.com/buzzySmile/QSimpleUpdater/master/example/remote_hosting/CURRENT_VERSION");
 ```
 d. check for updates whenever you want
 ```c++
